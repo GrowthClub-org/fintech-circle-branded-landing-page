@@ -53,3 +53,21 @@
 /go/b8s2 https://webinar.fintechcircle.com/?utm_source=linkedin&utm_medium=social&utm_campaign=content-b8&utm_content=ai-governance-image-b8S2 302
 /go/b8s5 https://webinar.fintechcircle.com/?utm_source=linkedin&utm_medium=social&utm_campaign=content-b8&utm_content=fintech-sector-image-b8S5 302
 /go/b8s7 https://webinar.fintechcircle.com/?utm_source=linkedin&utm_medium=social&utm_campaign=content-b8&utm_content=webinar-image-b8S7 302
+
+# W13 outreach (10 Dec 2026): Tantra email + LinkedIn links. 302 to the full UTM link.
+# Source of truth: Fintech prompts/templates/w13_templates.json (check_templates.py --redirects). Added 2026-11-28.
+/e1 https://webinar.fintechcircle.com/?utm_source=email&utm_medium=tantra&utm_campaign=w13_cold&utm_content=s1 302
+/e2 https://webinar.fintechcircle.com/?utm_source=email&utm_medium=tantra&utm_campaign=w13_cold&utm_content=s2 302
+/e3 https://webinar.fintechcircle.com/?utm_source=email&utm_medium=tantra&utm_campaign=w13_cold&utm_content=s3 302
+/e4 https://webinar.fintechcircle.com/?utm_source=email&utm_medium=tantra&utm_campaign=w13_cold&utm_content=s4 302
+/e5 https://webinar.fintechcircle.com/?utm_source=email&utm_medium=tantra&utm_campaign=w13_cold&utm_content=s5 302
+/e6 https://webinar.fintechcircle.com/?utm_source=email&utm_medium=tantra&utm_campaign=w13_cold&utm_content=s6 302
+/e0 https://webinar.fintechcircle.com/?utm_source=email&utm_medium=tantra&utm_campaign=w13_cold&utm_content=x1 302
+/in1 https://webinar.fintechcircle.com/?utm_source=linkedin&utm_medium=tantra&utm_campaign=w13_li&utm_content=s1 302
+/in2 https://webinar.fintechcircle.com/?utm_source=linkedin&utm_medium=tantra&utm_campaign=w13_li&utm_content=s2 302
+/in3 https://webinar.fintechcircle.com/?utm_source=linkedin&utm_medium=tantra&utm_campaign=w13_li&utm_content=s3 302
+/in4 https://webinar.fintechcircle.com/?utm_source=linkedin&utm_medium=tantra&utm_campaign=w13_li&utm_content=s4 302
+/in5 https://webinar.fintechcircle.com/?utm_source=linkedin&utm_medium=tantra&utm_campaign=w13_li&utm_content=s5 302
+/in6 https://webinar.fintechcircle.com/?utm_source=linkedin&utm_medium=tantra&utm_campaign=w13_li&utm_content=s6 302
+/in0 https://webinar.fintechcircle.com/?utm_source=linkedin&utm_medium=tantra&utm_campaign=w13_li&utm_content=x1 302
+/seat https://webinar.fintechcircle.com/?utm_source=email&utm_medium=tantra&utm_campaign=w13_confirm_seat 302
